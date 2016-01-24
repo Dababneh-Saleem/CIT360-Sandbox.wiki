@@ -7,11 +7,11 @@ For this week of class I have begun to predominatly research the topics relating
 
 For the MVC research I have found some useful videos on youtube and also some good content in the book "Doing More with Java".  Here below are some of the links to the areas I have found good content:
 
--What is MVC? Model View Controller - https://www.youtube.com/watch?v=qXRcVhWxuaU
--Model View Controller - https://www.youtube.com/watch?v=Iwwznm9XSME 
--A Better Understanding of MVC - http://www.bennadel.com/blog/2379-a-better-understanding-of-mvc-model-view-controller-thanks-to-steven-neiland.htm 
--Starting Ruby on Rails: What I wish I knew before - http://betterexplained.com/articles/starting-ruby-on-rails-what-i-wish-i-knew/ 
--Intermediate Rails: Understanding Models, Views and Controllers - http://betterexplained.com/articles/intermediate-rails-understanding-models-views-and-controllers/
+-What is MVC? Model View Controller - https://www.youtube.com/watch?v=qXRcVhWxuaU </br>
+-Model View Controller - https://www.youtube.com/watch?v=Iwwznm9XSME </br>
+-A Better Understanding of MVC - http://www.bennadel.com/blog/2379-a-better-understanding-of-mvc-model-view-controller-thanks-to-steven-neiland.htm </br>
+-Starting Ruby on Rails: What I wish I knew before - http://betterexplained.com/articles/starting-ruby-on-rails-what-i-wish-i-knew/ </br>
+-Intermediate Rails: Understanding Models, Views and Controllers - http://betterexplained.com/articles/intermediate-rails-understanding-models-views-and-controllers/</br>
 
 
 
