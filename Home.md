@@ -10,4 +10,8 @@ For the MVC research I have found some useful videos on youtube and also some go
 -What is MVC? Model View Controller - https://www.youtube.com/watch?v=qXRcVhWxuaU
 -Model View Controller - https://www.youtube.com/watch?v=Iwwznm9XSME 
 -A Better Understanding of MVC - http://www.bennadel.com/blog/2379-a-better-understanding-of-mvc-model-view-controller-thanks-to-steven-neiland.htm 
+-Starting Ruby on Rails: What I wish I knew before - http://betterexplained.com/articles/starting-ruby-on-rails-what-i-wish-i-knew/ 
+-Intermediate Rails: Understanding Models, Views and Controllers - http://betterexplained.com/articles/intermediate-rails-understanding-models-views-and-controllers/
+
+
 
