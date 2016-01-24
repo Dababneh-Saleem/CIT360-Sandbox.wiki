@@ -18,4 +18,6 @@ For the MVC research I have found some useful videos on youtube and also some go
 * Intermediate Rails: Understanding Models, Views and Controllers - http://betterexplained.com/articles/intermediate-rails-understanding-models-views-and-controllers/ 
 
 
+I conducted some team teaching this week on the topic of MVC which can be reviewed at: https://www.youtube.com/watch?v=nLpEXfVrCws&t=37m10s
+
 
