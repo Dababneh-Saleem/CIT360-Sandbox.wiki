@@ -4,7 +4,7 @@ Welcome to the CIT360-Sandbox wiki!
 Personal Semester Plan/Schedule - https://docs.google.com/spreadsheets/d/16U1voowlfRU2kssAPg_ZeZ9Gce0In7gFr2aAwbaepAA/edit?usp=sharing 
 
 
-Saleem Dababneh - Understanding Portfolio - Week 2
+Saleem Dababneh - Understanding Portfolio - Week 3
 ___
 
 For this week of class I have begun to predominatly research the topics relating to MVC so that I can teach my classmates / group.  I am also spending time to review and learn more about the UML design elements in preparation for our team project.
@@ -19,5 +19,12 @@ For the MVC research I have found some useful videos on youtube and also some go
 
 
 I conducted some team teaching this week on the topic of MVC which can be reviewed at: https://www.youtube.com/watch?v=nLpEXfVrCws&t=37m10s
+___
 
+___
+
+Saleem Dababneh - Understanding Portfolio - Week 4
+___
+
+Studying Threads/Safe Parallel Processing this week along with 
 
