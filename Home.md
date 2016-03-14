@@ -28,10 +28,10 @@ Saleem Dababneh - Understanding Portfolio - Week 4
 ___
 
 Studying for this week included topics on:
-	Threads/Safe Parallel Processing 
-	UML
-	Java Collections
-	Application Control Pattern
+* 	Threads/Safe Parallel Processing 
+* 	UML
+* 	Java Collections
+* 	Application Control Pattern
 
 
 
