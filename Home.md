@@ -8,9 +8,9 @@ ___
 Saleem Dababneh - Understanding Portfolio - Week 3
 ___
 
-For this week of class I have begun to predominatly research the topics relating to MVC so that I can teach my classmates / group.  I am also spending time to review and learn more about the UML design elements in preparation for our team project.
+For this week of class I have begun to predominately research the topics relating to MVC so that I can teach my classmates / group.  I am also spending time to review and learn more about the UML design elements in preparation for our team project.
 
-For the MVC research I have found some useful videos on youtube and also some good content in the book "Doing More with Java".  Here below are some of the links to the areas I have found good content:
+For the MVC research I have found some useful videos on YouTube and also some good content in the book "Doing More with Java".  Here below are some of the links to the areas I have found good content:
 
 * What is MVC? Model View Controller - https://www.youtube.com/watch?v=qXRcVhWxuaU 
 * Model View Controller - https://www.youtube.com/watch?v=Iwwznm9XSME 
