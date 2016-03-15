@@ -33,6 +33,18 @@ Studying for this week included topics on:
 * Java Collections
 * Application Control Pattern
 
+For the UML research I have found some helpful videos on YouTube and also some good content in the book "Doing More with Java".  Here below are some of the links to the areas I have found good content:
+
+* Chapter 1, Section 4 of our course booklet provided some good info on Unified Modeling language (UML)
+* UML 2 Use Case Diagrams: An Agile Introduction - http://www.agilemodeling.com/artifacts/useCaseDiagram.htm
+* UML 2.0 Video Tutorial - https://www.youtube.com/watch?v=OkC7HKtiZC0 
+* UML 2.0 Activity Diagrams - https://www.youtube.com/watch?v=XFTAIj2N2Lc 
+* Activity Diagram Cheat Sheet: http://goo.gl/Pn79z
+* UML 2.0 Sequence Diagrams - https://www.youtube.com/watch?v=cxG-qWthxt4 
+* UML Sequence Diagram Cheat Sheet: http://goo.gl/L0DoU/ 
+* UML – Use Case Diagrams - http://www.tutorialspoint.com/uml/uml_use_case_diagram.htm
+* Setting the Right Approach - http://www.pmi.org/learning/setting-course-right-approach-4038 
+* UML Use Case Diagrams - http://www.uml-diagrams.org/use-case-diagrams.html 
 
 
 
