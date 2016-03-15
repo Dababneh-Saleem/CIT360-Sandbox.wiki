@@ -47,4 +47,17 @@ For the UML research I have found some helpful videos on YouTube and also some g
 * UML Use Case Diagrams - http://www.uml-diagrams.org/use-case-diagrams.html 
 
 
+For the Thread Safe Parallel Processing I found most of the helpful information from these sources:
+
+*
+
+
+___
+
+___
+
+Saleem Dababneh - Understanding Portfolio - Week 5
+___
+
+
 
