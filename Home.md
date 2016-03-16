@@ -49,7 +49,29 @@ For the UML research I have found some helpful videos on YouTube and also some g
 
 For the Thread Safe Parallel Processing I found most of the helpful information from these sources:
 
-*
+* Chapter 5 of our course booklet provided info on Parallel Processing
+* Scaling and Parallel Processing - http://docs.spring.io/spring-batch/reference/html/scalability.html
+* How Parallel Processing Works - http://computer.howstuffworks.com/parallel-processing.htm
+* Difference between concurrent programming and parallel programming - http://stackoverflow.com/questions/1897993/difference-between-concurrent-programming-and-parallel-programming 
+* Sequential vs. Parallel Processing - https://www.youtube.com/watch?v=g34a1aM6jk0 
+* "Java 8 Parallel Streams Workshop", by Stuart Marks - https://www.youtube.com/watch?v=LRh0nDuYCyY
+
+
+For the Java Collections research I found the following material:
+
+* Java Collections Framework Tutorial Part 1 - https://www.youtube.com/watch?v=mkCTxtLe7XU&list=PLB841C370FAFB8EC7 
+* Intermediate Java Tutorial - 4 - Introduction to Collections - https://www.youtube.com/watch?v=jU5ACV5MucM 
+* Chapter 3, Section 1 & 2 of our course booklet provided info on Java and Collections
+* The Java Tutorials – The List Interface - https://docs.oracle.com/javase/tutorial/collections/interfaces/list.html
+* HashMap: Java Collections Framework Tutorial - https://www.youtube.com/watch?v=-JOSjIan2g0 
+* Java List Collection Tutorial and Examples - http://www.codejava.net/java-core/collections/java-list-collection-tutorial-and-examples 
+* Collections in Java - http://www.javaranch.com/journal/2002/06/listinterface.html
+
+
+For the Application Control Pattern I reviewed and researched from the following sources:
+
+* Chapter 7, Section 1 of our course booklet provided info on Application Controller Pattern
+
 
 
 ___
