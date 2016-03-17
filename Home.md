@@ -7,7 +7,7 @@ Team documentation (Meeting Minutes, Schedule, diagrams, presentations) - https:
 ___
 ___ 
 
-Saleem Dababneh - Understanding Portfolio - Week 3
+Saleem Dababneh - **Understanding Portfolio - Week 3**
 ___
 
 Studying for this week included topics on:
@@ -57,7 +57,7 @@ ___
 
 ___
 
-Saleem Dababneh - Understanding Portfolio - Week 4
+Saleem Dababneh - **Understanding Portfolio - Week 4**
 ___
 
 Studying for this week included topics on:
@@ -105,7 +105,7 @@ ___
 
 ___
 
-Saleem Dababneh - Understanding Portfolio - Week 5
+Saleem Dababneh - **Understanding Portfolio - Week 5**
 ___
 
 Studying for this week included topics on:
@@ -124,7 +124,7 @@ ___
 
 ___
 
-Saleem Dababneh - Understanding Portfolio - Week 6
+Saleem Dababneh - **Understanding Portfolio - Week 6**
 ___
 
 Java Collections Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/master/TestThread/Cit360-master/CollectionsTesting/src 
@@ -140,7 +140,7 @@ ___
 
 ___
 
-Saleem Dababneh - Understanding Portfolio - Week 7
+Saleem Dababneh - **Understanding Portfolio - Week 7**
 ___
 
 
@@ -158,7 +158,7 @@ ___
 
 ___
 
-Saleem Dababneh - Understanding Portfolio - Week 8 
+Saleem Dababneh - **Understanding Portfolio - Week 8** 
 ___
 
 Hibernate sample code – 
