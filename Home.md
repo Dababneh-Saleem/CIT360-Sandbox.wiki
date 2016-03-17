@@ -1,5 +1,5 @@
 ###Welcome to the CIT360-Sandbox wiki!
-##Saleem Dababneh
+## Saleem Dababneh
 
 Personal Semester Plan/Schedule - https://docs.google.com/spreadsheets/d/16U1voowlfRU2kssAPg_ZeZ9Gce0In7gFr2aAwbaepAA/edit?usp=sharing 
 
@@ -89,18 +89,16 @@ ___
 For **JUnit testing** I researched online and in our text book plus I referred to past class texts:
 
 * Chapter 3, Section 3 of our course booklet provided a good overview of JUnit testing
-* 
+* Unit Testing with JUnit - http://www.vogella.com/tutorials/JUnit/article.html 
+* Unit Testing in Java with JUnit - https://app.pluralsight.com/library/courses/java-unit-testing-junit/table-of-contents (This included 2.5 hours of video instruction)
 
 
 ___
 For ** HTTP URL Connection** I found most information online but did find the basics covered in our textbook too:
 
 * Chapter 6, Section 3 of our course booklet provided an overview of Java HTTP
-* 
-
-
-
-
+* HTTPURLConnection - http://developer.android.com/reference/java/net/HttpURLConnection.html 
+* HTTP URL Connection Explained - http://stackoverflow.com/questions/10116961/can-you-explain-the-httpurlconnection-connection-process 
 ___
 
 ___
@@ -116,8 +114,20 @@ Studying for this week included topics on:
 ___
 For the **Hibernate** research I found the following materials:
 * Chapter 8, Section 1 of our course booklet provided info on Hibernate
-* 
+* Introduction to Hibernate - https://app.pluralsight.com/library/courses/hibernate-introduction/table-of-contents (Contained 3.5 hours worth of video instruction in Hibernate)
 
+
+___
+For the **JSON Serialization** research I found the following materials:
+* Chapter 4, Section 1 in the course booklet.
+* What is JSON? - http://www.vogella.com/tutorials/JSON/article.html 
+* How to Serialize and Deserialize JSON Data - https://msdn.microsoft.com/en-us/library/bb412179(v=vs.110).aspx 
+* Getting Started with JSON - https://app.pluralsight.com/library/courses/json-csharp-jsondotnet-getting-started/table-of-contents 
+
+
+For the **Socket IO** research I found the following materials:
+* Chapter 6, Section 1 covered this in our course book.
+* Java Socket Programming Examples - http://cs.lmu.edu/~ray/notes/javanetexamples/ 
 
 
 ___
@@ -127,13 +137,16 @@ ___
 ## **Understanding Portfolio - Week 6**
 ___
 
-Java Collections Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/master/TestThread/Cit360-master/CollectionsTesting/src 
 
-Application Controller Sample Code -  https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/master/TestThread/Cit360-master/AppControlDemo/src/appcontroldemo 
+Portfolio Source Code Root: https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master 
 
-HTTP URL Connections Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/master/TestThread/Cit360-master/HttpURL/src/httpurl 
+Java Collections Sample Code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/JavaCollectionsFramework 
 
-MVC Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/master/TestThread/Cit360-master/MVCTesting/src/mvctesting 
+Application Controller Sample Code -  https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyApplicationControlPattern 
+
+HTTP URL Connections Sample Code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/AndroidHTTPCommunicationSB1 
+
+MVC Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MVCExample 
 
 
 ___
@@ -144,9 +157,11 @@ ___
 ___
 
 
-Thread Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/master/TestThread/Cit360-master/TestThread/src 
+Thread Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyThread 
 
-JSON Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/master/TestThread/Cit360-master/JSONTest/src/jsontest 
+JSON Sample Code – In NetBeans only at this point
+
+JUnit Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyJUnitTest 
 
 UML Use Case Diagram – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/Use%20Case%20Diagram.docx 
 
@@ -161,12 +176,12 @@ ___
 ## **Understanding Portfolio - Week 8** 
 ___
 
-Hibernate sample code – 
+Hibernate sample code – In Netbeans Only at this point
 
-Socket IO sample code - 
+Socket IO sample code – In Netbeans Only at this point
 
 UML Sequence Diagram – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/Sequence%20Diagram.docx 
 
 UML Class Diagram – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/CLASS%20DIAGRAMS.docx 
 
-System Level and Unit Tests - https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/System%20Level%20Testing.docx 
+System Level and Unit Tests - https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/System%20Level%20Testing.docx
