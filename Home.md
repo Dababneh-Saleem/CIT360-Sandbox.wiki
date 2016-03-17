@@ -15,7 +15,7 @@ Studying for this week included topics on:
 * UML
 * Threads/Safe Parallel Processing 
 
-
+___
 For this week of class I have begun to predominately research the topics relating to MVC so that I can teach my classmates / group.  I am also spending time to review and learn more about the UML design elements in preparation for our team project.
 
 For the **MVC** research I have found some useful videos on YouTube and also some good content in the book "Doing More with Java".  Here below are some of the links to the areas I have found good content:
@@ -26,9 +26,9 @@ For the **MVC** research I have found some useful videos on YouTube and also som
 * Starting Ruby on Rails: What I wish I knew before - http://betterexplained.com/articles/starting-ruby-on-rails-what-i-wish-i-knew/ 
 * Intermediate Rails: Understanding Models, Views and Controllers - http://betterexplained.com/articles/intermediate-rails-understanding-models-views-and-controllers/ 
 
-
 I conducted some team teaching this week on the topic of MVC which can be reviewed at: https://www.youtube.com/watch?v=nLpEXfVrCws&t=37m10s
 
+___
 For the **UML** research I have found some helpful videos on YouTube and also some good content in the book "Doing More with Java".  Here below are some of the links to the areas I have found good content:
 
 * Chapter 1, Section 4 of our course booklet provided some good info on Unified Modeling language (UML)
@@ -43,7 +43,7 @@ For the **UML** research I have found some helpful videos on YouTube and also so
 * UML Use Case Diagrams - http://www.uml-diagrams.org/use-case-diagrams.html 
 
 
-
+___
 For the **Thread Safe Parallel Processing** I found most of the helpful information from these sources:
 
 * Chapter 5 of our course booklet provided info on Parallel Processing
@@ -66,7 +66,7 @@ Studying for this week included topics on:
 * JUnit Testing
 * HTTP URL Connection
 
-
+___
 For the **Java Collections** research I found the following material:
 
 * Java Collections Framework Tutorial Part 1 - https://www.youtube.com/watch?v=mkCTxtLe7XU&list=PLB841C370FAFB8EC7 
@@ -77,7 +77,7 @@ For the **Java Collections** research I found the following material:
 * Java List Collection Tutorial and Examples - http://www.codejava.net/java-core/collections/java-list-collection-tutorial-and-examples 
 * Collections in Java - http://www.javaranch.com/journal/2002/06/listinterface.html
 
-
+___
 For the **Application Controller Pattern** I reviewed and researched from the following sources:
 
 * Chapter 7, Section 1 of our course booklet provided info on Application Controller Pattern
@@ -85,14 +85,14 @@ For the **Application Controller Pattern** I reviewed and researched from the fo
 * Application Controller - http://martinfowler.com/eaaCatalog/applicationController.html
 * MSDN Application Controller - https://msdn.microsoft.com/en-us/library/ff709908.aspx 
 
-
+___
 For **JUnit testing** I researched online and in our text book plus I referred to past class texts:
 
 * Chapter 3, Section 3 of our course booklet provided a good overview of JUnit testing
 * 
 
 
-
+___
 For ** HTTP URL Connection** I found most information online but did find the basics covered in our textbook too:
 
 * Chapter 6, Section 3 of our course booklet provided an overview of Java HTTP
@@ -113,7 +113,7 @@ Studying for this week included topics on:
 * JSON
 * Socket IO
 
-
+___
 For the **Hibernate** research I found the following materials:
 * Chapter 8, Section 1 of our course booklet provided info on Hibernate
 * 
@@ -148,11 +148,11 @@ Thread Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/mast
 
 JSON Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/master/TestThread/Cit360-master/JSONTest/src/jsontest 
 
-Use Case Diagram – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/Use%20Case%20Diagram.docx 
+UML Use Case Diagram – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/Use%20Case%20Diagram.docx 
 
-Use Case Document – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/Use%20Case%20Documents.docx 
+UML Use Case Document – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/Use%20Case%20Documents.docx 
 
-State Diagram - https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/State%20Diagram.docx 
+UML State Diagram - https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/State%20Diagram.docx 
 
 ___
 
@@ -165,8 +165,8 @@ Hibernate sample code –
 
 Socket IO sample code - 
 
-Sequence Diagram – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/Sequence%20Diagram.docx 
+UML Sequence Diagram – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/Sequence%20Diagram.docx 
 
-Class Diagram – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/CLASS%20DIAGRAMS.docx c
+UML Class Diagram – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/CLASS%20DIAGRAMS.docx 
 
 System Level and Unit Tests - https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/System%20Level%20Testing.docx 
