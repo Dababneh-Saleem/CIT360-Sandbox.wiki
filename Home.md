@@ -71,7 +71,9 @@ For the **Java Collections** research I found the following material:
 For the **Application Control Pattern** I reviewed and researched from the following sources:
 
 * Chapter 7, Section 1 of our course booklet provided info on Application Controller Pattern
-
+* Application Controller Design Pattern - https://www.youtube.com/watch?v=dB6DL2R86nw 
+* Application Controller - http://martinfowler.com/eaaCatalog/applicationController.html
+* MSDN Application Controller - https://msdn.microsoft.com/en-us/library/ff709908.aspx 
 
 
 ___
