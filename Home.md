@@ -1,5 +1,5 @@
-Welcome to the CIT360-Sandbox wiki!
-
+###Welcome to the CIT360-Sandbox wiki!
+##Saleem Dababneh
 
 Personal Semester Plan/Schedule - https://docs.google.com/spreadsheets/d/16U1voowlfRU2kssAPg_ZeZ9Gce0In7gFr2aAwbaepAA/edit?usp=sharing 
 
@@ -7,7 +7,7 @@ Team documentation (Meeting Minutes, Schedule, diagrams, presentations) - https:
 ___
 ___ 
 
-## **Saleem Dababneh - Understanding Portfolio - Week 3**
+## **Understanding Portfolio - Week 3**
 ___
 
 Studying for this week included topics on:
@@ -57,7 +57,7 @@ ___
 
 ___
 
-## **Saleem Dababneh - Understanding Portfolio - Week 4**
+## **Understanding Portfolio - Week 4**
 ___
 
 Studying for this week included topics on:
@@ -105,7 +105,7 @@ ___
 
 ___
 
-## **Saleem Dababneh - Understanding Portfolio - Week 5**
+## **Understanding Portfolio - Week 5**
 ___
 
 Studying for this week included topics on:
@@ -124,7 +124,7 @@ ___
 
 ___
 
-## **Saleem Dababneh - Understanding Portfolio - Week 6**
+## **Understanding Portfolio - Week 6**
 ___
 
 Java Collections Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/master/TestThread/Cit360-master/CollectionsTesting/src 
@@ -140,7 +140,7 @@ ___
 
 ___
 
-## **Saleem Dababneh - Understanding Portfolio - Week 7**
+## **Understanding Portfolio - Week 7**
 ___
 
 
@@ -158,7 +158,7 @@ ___
 
 ___
 
-## **Saleem Dababneh - Understanding Portfolio - Week 8** 
+## **Understanding Portfolio - Week 8** 
 ___
 
 Hibernate sample code – 
