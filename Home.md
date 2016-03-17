@@ -185,3 +185,13 @@ UML Sequence Diagram – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/
 UML Class Diagram – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/CLASS%20DIAGRAMS.docx 
 
 System Level and Unit Tests - https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/System%20Level%20Testing.docx
+
+
+___
+
+___
+
+## **Understanding Portfolio - Week 9** 
+___
+
+This week I am working on updating UML diagrams in relation to my coursework.  
