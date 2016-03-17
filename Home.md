@@ -10,7 +10,7 @@ ___
 
 For this week of class I have begun to predominately research the topics relating to MVC so that I can teach my classmates / group.  I am also spending time to review and learn more about the UML design elements in preparation for our team project.
 
-For the MVC research I have found some useful videos on YouTube and also some good content in the book "Doing More with Java".  Here below are some of the links to the areas I have found good content:
+For the **MVC** research I have found some useful videos on YouTube and also some good content in the book "Doing More with Java".  Here below are some of the links to the areas I have found good content:
 
 * What is MVC? Model View Controller - https://www.youtube.com/watch?v=qXRcVhWxuaU 
 * Model View Controller - https://www.youtube.com/watch?v=Iwwznm9XSME 
@@ -33,7 +33,7 @@ Studying for this week included topics on:
 * Java Collections
 * Application Control Pattern
 
-For the UML research I have found some helpful videos on YouTube and also some good content in the book "Doing More with Java".  Here below are some of the links to the areas I have found good content:
+For the **UML** research I have found some helpful videos on YouTube and also some good content in the book "Doing More with Java".  Here below are some of the links to the areas I have found good content:
 
 * Chapter 1, Section 4 of our course booklet provided some good info on Unified Modeling language (UML)
 * UML 2 Use Case Diagrams: An Agile Introduction - http://www.agilemodeling.com/artifacts/useCaseDiagram.htm
@@ -47,7 +47,7 @@ For the UML research I have found some helpful videos on YouTube and also some g
 * UML Use Case Diagrams - http://www.uml-diagrams.org/use-case-diagrams.html 
 
 
-For the Thread Safe Parallel Processing I found most of the helpful information from these sources:
+For the **Thread Safe Parallel Processing** I found most of the helpful information from these sources:
 
 * Chapter 5 of our course booklet provided info on Parallel Processing
 * Scaling and Parallel Processing - http://docs.spring.io/spring-batch/reference/html/scalability.html
@@ -57,7 +57,7 @@ For the Thread Safe Parallel Processing I found most of the helpful information 
 * "Java 8 Parallel Streams Workshop", by Stuart Marks - https://www.youtube.com/watch?v=LRh0nDuYCyY
 
 
-For the Java Collections research I found the following material:
+For the **Java Collections** research I found the following material:
 
 * Java Collections Framework Tutorial Part 1 - https://www.youtube.com/watch?v=mkCTxtLe7XU&list=PLB841C370FAFB8EC7 
 * Intermediate Java Tutorial - 4 - Introduction to Collections - https://www.youtube.com/watch?v=jU5ACV5MucM 
@@ -68,7 +68,7 @@ For the Java Collections research I found the following material:
 * Collections in Java - http://www.javaranch.com/journal/2002/06/listinterface.html
 
 
-For the Application Control Pattern I reviewed and researched from the following sources:
+For the **Application Control Pattern** I reviewed and researched from the following sources:
 
 * Chapter 7, Section 1 of our course booklet provided info on Application Controller Pattern
 
