@@ -4,7 +4,6 @@ Welcome to the CIT360-Sandbox wiki!
 Personal Semester Plan/Schedule - https://docs.google.com/spreadsheets/d/16U1voowlfRU2kssAPg_ZeZ9Gce0In7gFr2aAwbaepAA/edit?usp=sharing 
 
 Team documentation (Meeting Minutes, Schedule, diagrams, presentations) - https://drive.google.com/drive/folders/0B3TcDil49wm8LTJxQk90RjZUMm8 
-
 ___
 ___ 
 
@@ -86,6 +85,22 @@ For the **Application Controller Pattern** I reviewed and researched from the fo
 * Application Controller - http://martinfowler.com/eaaCatalog/applicationController.html
 * MSDN Application Controller - https://msdn.microsoft.com/en-us/library/ff709908.aspx 
 
+
+For **JUnit testing** I researched online and in our text book plus I referred to past class texts:
+
+* Chapter 3, Section 3 of our course booklet provided a good overview of JUnit testing
+* 
+
+
+
+For ** HTTP URL Connection** I found most information online but did find the basics covered in our textbook too:
+
+* Chapter 6, Section 3 of our course booklet provided an overview of Java HTTP
+* 
+
+
+
+
 ___
 
 ___
@@ -99,4 +114,59 @@ Studying for this week included topics on:
 * Socket IO
 
 
+For the **Hibernate** research I found the following materials:
+* Chapter 8, Section 1 of our course booklet provided info on Hibernate
+* 
 
+
+
+___
+
+___
+
+Saleem Dababneh - Understanding Portfolio - Week 6
+___
+
+Java Collections Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/master/TestThread/Cit360-master/CollectionsTesting/src 
+
+Application Controller Sample Code -  https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/master/TestThread/Cit360-master/AppControlDemo/src/appcontroldemo 
+
+HTTP URL Connections Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/master/TestThread/Cit360-master/HttpURL/src/httpurl 
+
+MVC Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/master/TestThread/Cit360-master/MVCTesting/src/mvctesting 
+
+
+___
+
+___
+
+Saleem Dababneh - Understanding Portfolio - Week 7
+___
+
+
+Thread Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/master/TestThread/Cit360-master/TestThread/src 
+
+JSON Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/master/TestThread/Cit360-master/JSONTest/src/jsontest 
+
+Use Case Diagram – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/Use%20Case%20Diagram.docx 
+
+Use Case Document – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/Use%20Case%20Documents.docx 
+
+State Diagram - https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/State%20Diagram.docx 
+
+___
+
+___
+
+Saleem Dababneh - Understanding Portfolio - Week 8 
+___
+
+Hibernate sample code – 
+
+Socket IO sample code - 
+
+Sequence Diagram – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/Sequence%20Diagram.docx 
+
+Class Diagram – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/CLASS%20DIAGRAMS.docx c
+
+System Level and Unit Tests - https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/System%20Level%20Testing.docx 
