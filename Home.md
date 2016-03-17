@@ -8,6 +8,12 @@ ___
 Saleem Dababneh - Understanding Portfolio - Week 3
 ___
 
+Studying for this week included topics on:
+* MVC
+* UML
+* Threads/Safe Parallel Processing 
+
+
 For this week of class I have begun to predominately research the topics relating to MVC so that I can teach my classmates / group.  I am also spending time to review and learn more about the UML design elements in preparation for our team project.
 
 For the **MVC** research I have found some useful videos on YouTube and also some good content in the book "Doing More with Java".  Here below are some of the links to the areas I have found good content:
@@ -20,18 +26,6 @@ For the **MVC** research I have found some useful videos on YouTube and also som
 
 
 I conducted some team teaching this week on the topic of MVC which can be reviewed at: https://www.youtube.com/watch?v=nLpEXfVrCws&t=37m10s
-___
-
-___
-
-Saleem Dababneh - Understanding Portfolio - Week 4
-___
-
-Studying for this week included topics on:
-* UML
-* Threads/Safe Parallel Processing 
-* Java Collections
-* Application Control Pattern
 
 For the **UML** research I have found some helpful videos on YouTube and also some good content in the book "Doing More with Java".  Here below are some of the links to the areas I have found good content:
 
@@ -47,6 +41,7 @@ For the **UML** research I have found some helpful videos on YouTube and also so
 * UML Use Case Diagrams - http://www.uml-diagrams.org/use-case-diagrams.html 
 
 
+
 For the **Thread Safe Parallel Processing** I found most of the helpful information from these sources:
 
 * Chapter 5 of our course booklet provided info on Parallel Processing
@@ -55,6 +50,19 @@ For the **Thread Safe Parallel Processing** I found most of the helpful informat
 * Difference between concurrent programming and parallel programming - http://stackoverflow.com/questions/1897993/difference-between-concurrent-programming-and-parallel-programming 
 * Sequential vs. Parallel Processing - https://www.youtube.com/watch?v=g34a1aM6jk0 
 * "Java 8 Parallel Streams Workshop", by Stuart Marks - https://www.youtube.com/watch?v=LRh0nDuYCyY
+
+___
+
+___
+
+Saleem Dababneh - Understanding Portfolio - Week 4
+___
+
+Studying for this week included topics on:
+* Java Collections
+* Application Control Pattern
+* JUnit Testing
+* HTTP URL Connection
 
 
 For the **Java Collections** research I found the following material:
@@ -68,13 +76,12 @@ For the **Java Collections** research I found the following material:
 * Collections in Java - http://www.javaranch.com/journal/2002/06/listinterface.html
 
 
-For the **Application Control Pattern** I reviewed and researched from the following sources:
+For the **Application Controller Pattern** I reviewed and researched from the following sources:
 
 * Chapter 7, Section 1 of our course booklet provided info on Application Controller Pattern
 * Application Controller Design Pattern - https://www.youtube.com/watch?v=dB6DL2R86nw 
 * Application Controller - http://martinfowler.com/eaaCatalog/applicationController.html
 * MSDN Application Controller - https://msdn.microsoft.com/en-us/library/ff709908.aspx 
-
 
 ___
 
@@ -82,6 +89,11 @@ ___
 
 Saleem Dababneh - Understanding Portfolio - Week 5
 ___
+
+Studying for this week included topics on:
+* Hibernate
+* JSON
+* Socket IO
 
 
 
