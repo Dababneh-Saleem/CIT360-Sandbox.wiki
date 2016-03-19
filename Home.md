@@ -178,7 +178,7 @@ ___
 ___
 
 Hibernate sample code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyHibernate/src/javaapplication6
-**(Above sample includes JSON, Collections & JUnit testing)**
+**(This sample includes JSON, Collections & JUnit testing)**
 
 Socket IO sample code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/MySocketClientServer/src/com/sample/socket
 
