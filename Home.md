@@ -142,14 +142,13 @@ ___
 
 Portfolio Source Code Root: https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master 
 
-Java Collections Sample Code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/JavaCollectionsFramework 
+Java Collections Sample Code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/JavaCollectionsFramework/src/javacollectionsframework/
 
-Application Controller Sample Code -  https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyApplicationControlPattern 
+Application Controller Sample Code -  https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyApplicationControlPattern/src/myapplicationcontrolpattern
 
-HTTP URL Connections Sample Code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/AndroidHTTPCommunicationSB1 
+HTTP URL Connections Sample Code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/AndroidHTTPCommunicationSB1/src/javaapplication1 
 
-MVC Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MVCExample 
-
+MVC Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MVCExample/src/mvcexample
 
 ___
 
@@ -159,11 +158,11 @@ ___
 ___
 
 
-Thread Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyThread 
+Thread Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyThread/src/mythread 
 
-JSON Sample Code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyJSON
+JSON Sample Code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyJSON/src/myjson 
 
-JUnit Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyJUnitTest 
+JUnit Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyJUnitTest/src/myjunittest
 
 UML Use Case Diagram – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/Use%20Case%20Diagram.docx 
 
@@ -178,9 +177,10 @@ ___
 ## **Understanding Portfolio - Week 8** 
 ___
 
-Hibernate sample code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyHibernate
+Hibernate sample code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyHibernate/src/javaapplication6
+**(Above sample includes JSON, Collections & JUnit testing)**
 
-Socket IO sample code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/MySocketClientServer
+Socket IO sample code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/MySocketClientServer/src/com/sample/socket
 
 UML Sequence Diagram – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/Sequence%20Diagram.docx 
 
