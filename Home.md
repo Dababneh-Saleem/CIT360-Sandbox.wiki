@@ -197,3 +197,12 @@ ___
 ___
 
 This week I am working on updating UML diagrams in relation to my coursework.  
+
+___
+
+___
+
+## **Understanding Portfolio - Week 10** 
+___
+
+This week I've updated my projects to include multiple samples within one (see the Hibernate project update).  Now proceeding to build my personal app and the related UML docs.
