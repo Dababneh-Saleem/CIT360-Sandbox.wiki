@@ -161,7 +161,7 @@ ___
 
 Thread Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyThread 
 
-JSON Sample Code – In NetBeans only at this point
+JSON Sample Code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyJSON
 
 JUnit Sample Code - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyJUnitTest 
 
@@ -178,9 +178,9 @@ ___
 ## **Understanding Portfolio - Week 8** 
 ___
 
-Hibernate sample code – In Netbeans Only at this point
+Hibernate sample code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyHibernate
 
-Socket IO sample code – In Netbeans Only at this point
+Socket IO sample code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/MySocketClientServer
 
 UML Sequence Diagram – https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/Sequence%20Diagram.docx 
 
