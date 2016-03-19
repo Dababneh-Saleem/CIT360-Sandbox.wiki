@@ -96,7 +96,7 @@ For **JUnit testing** I researched online and in our text book plus I referred t
 
 
 ___
-For ** HTTP URL Connection** I found most information online but did find the basics covered in our textbook too:
+For **HTTP URL Connection** I found most information online but did find the basics covered in our textbook too:
 
 * Chapter 6, Section 3 of our course booklet provided an overview of Java HTTP
 * HTTPURLConnection - http://developer.android.com/reference/java/net/HttpURLConnection.html 
