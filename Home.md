@@ -196,7 +196,7 @@ ___
 ## **Understanding Portfolio - Week 9** 
 ___
 
-This week I am working on updating UML diagrams in relation to my coursework.  
+This week I am working on updating UML diagrams in relation to my coursework.  I am also working to build a personal app that will incorporate the different rubric objectives.  
 
 ___
 
