@@ -1,11 +1,11 @@
 ###Welcome to the CIT360-Sandbox wiki!
 ## Saleem Dababneh
 
-**Personal Semester Plan/Schedule** - https://docs.google.com/spreadsheets/d/16U1voowlfRU2kssAPg_ZeZ9Gce0In7gFr2aAwbaepAA/edit?usp=sharing 
+**Personal Semester Plan/Schedule** - [Right-Click to open in a New Tab] -  https://docs.google.com/spreadsheets/d/16U1voowlfRU2kssAPg_ZeZ9Gce0In7gFr2aAwbaepAA/edit?usp=sharing 
 
 **Portfolio Source Code Root**: https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master
 
-**Team documentation** (Meeting Minutes, Schedule, diagrams, presentations) - https://drive.google.com/drive/folders/0B3TcDil49wm8LTJxQk90RjZUMm8 
+**Team documentation** (Meeting Minutes, Schedule, diagrams, presentations) - [Right-Click to open in a New Tab] - https://drive.google.com/drive/folders/0B3TcDil49wm8LTJxQk90RjZUMm8 
 ___
 ___ 
 
