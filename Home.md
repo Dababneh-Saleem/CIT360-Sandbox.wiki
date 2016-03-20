@@ -205,4 +205,10 @@ ___
 ## **Understanding Portfolio - Week 10** 
 ___
 
-This week I've updated my projects to include multiple samples within one (see the Hibernate project update).  Now proceeding to build my personal app and the related UML docs.
+This week I've updated my projects to include multiple samples within one (see the Hibernate project update).  
+Hibernate sample code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyHibernate/src/javaapplication6
+**(This sample includes JSON, Collections & JUnit testing)**
+
+Also refactored and cleaned-up the Socket IO sample code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/MySocketClientServer/src/com/sample/socket
+
+Now proceeding to build my personal app and the related UML docs.
