@@ -212,3 +212,15 @@ Hibernate sample code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree
 Also refactored and cleaned-up the Socket IO sample code – https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/MySocketClientServer/src/com/sample/socket
 
 Now proceeding to build my personal app and the related UML docs.
+
+
+___
+
+___
+
+## **Understanding Portfolio - Week 11** 
+___
+
+This week I have added in the JUnit Testing to my Hibernate Project.  I built a JUnit class from scratch and then used NetBeans afterwards to auto-generate one to compare and contrast.  The code changes/updates can be seen here: https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyHibernate
+
+I also updated my HTTP URL Connections code to incorporate log4j per Br. Tuckett's recommendation to earn a Strongly Agree.  Those changes are found here:  https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/AndroidHTTPCommunicationSB1/src
