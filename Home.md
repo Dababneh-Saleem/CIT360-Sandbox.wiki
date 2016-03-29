@@ -226,3 +226,14 @@ This week I have added in the JUnit Testing to my Hibernate Project.  I built a 
 I also updated my HTTP URL Connections code to incorporate log4j per Br. Tuckett's recommendation to earn a Strongly Agree.  Those changes are found here:  https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/AndroidHTTPCommunicationSB1/src
 
 Continuing to work on the UML diagrams which I will upload once ready.  
+
+
+___
+
+___
+
+## **Understanding Portfolio - Week 12** 
+___
+
+Updated UML Use Case Document - https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/Portfolio/GameOn%20-%20Use%20Case%20Document.pdf
+
