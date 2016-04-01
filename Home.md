@@ -235,7 +235,7 @@ ___
 ## **Understanding Portfolio - Week 12** 
 ___
 
-Updated MVC project that incorporates **HTTP URL Connection**, **Socket IO**, **Threading** and **ACP** - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MVCExample/src/mvcexample
+Updated MVC project that incorporates **HTTP URL Connection**, **Socket IO**, **Threading** and **ACP** - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MVCExample/src 
 
 Updated MyHibernate project that incorporates **JUnit testing**. The update now includes assert methods as per instructor feedback - https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master/MyHibernate/test/javaapplication6 
 
