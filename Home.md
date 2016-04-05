@@ -242,4 +242,14 @@ Updated MyHibernate project that incorporates **JUnit testing**. The update now 
 Updated UML Use Case Document - https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/Portfolio/GameOn%20-%20Use%20Case%20Document.pdf
 
 
+___
+
+___
+
+## **Understanding Portfolio - FINAL Week** 
+___
+
+
+In thinking about the means in which you have to review my work I realized that I was making it quite difficult for you to navigate through my sample.  I spent some time today refactoring my sample into one application package.  You can find the updated sample here: https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/MVCIntegrationSample/src/integrationsample
+
 
