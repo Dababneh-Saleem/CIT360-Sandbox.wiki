@@ -268,7 +268,7 @@ I have completed my Final Journal and the Professional Behavior Report.  Both ha
 
 *Final Journal Report - https://plus.google.com/u/0/communities/113352767320670346428/stream/b894aa8b-e470-4640-b7bd-607e8f36aab9
 
-*Professional Behavior Report - https://plus.google.com/u/0/communities/113352767320670346428/stream/01061865-4c35-4eed-b3e6-88594b0e26c4
+*Professional Behavior Report - [https://plus.google.com/u/0/communities/113352767320670346428/stream/01061865-4c35-4eed-b3e6-88594b0e26c4](https://plus.google.com/u/0/communities/113352767320670346428/stream/01061865-4c35-4eed-b3e6-88594b0e26c4)
 
 
 
