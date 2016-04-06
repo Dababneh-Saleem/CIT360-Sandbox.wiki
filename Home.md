@@ -4,7 +4,7 @@
 **Personal Semester Plan/Schedule** - [Right-Click to open in a New Tab] -  
 
 
-<a href="https://docs.google.com/spreadsheets/d/16U1voowlfRU2kssAPg_ZeZ9Gce0In7gFr2aAwbaepAA/edit?usp=sharing" target="_blank">https://docs.google.com/spreadsheets/d/16U1voowlfRU2kssAPg_ZeZ9Gce0In7gFr2aAwbaepAA/edit?usp=sharing</a>
+<a href="https://docs.google.com/spreadsheets/d/16U1voowlfRU2kssAPg_ZeZ9Gce0In7gFr2aAwbaepAA/edit?usp=sharing" target="_blank"> Individual Plan </a>
 
 
 **Portfolio Source Code Root**: https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master
