@@ -4,7 +4,7 @@
 **Personal Semester Plan/Schedule** - [Right-Click to open in a New Tab] -  
 https://docs.google.com/spreadsheets/d/16U1voowlfRU2kssAPg_ZeZ9Gce0In7gFr2aAwbaepAA/edit?usp=sharing
 
-This is [a link](www.saleemdababneh.com:target="_blank") that opens in a new window.
+`<a href="http://example.com/" target="_blank">Hello, world!</a>`
 
 
 **Portfolio Source Code Root**: https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master
