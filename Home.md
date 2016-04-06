@@ -6,7 +6,7 @@
 
 **Portfolio Source Code Root**: <a href="https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master" target="_blank">github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/CIT360PersonalSandbox-master</a>
 
-**Team documentation** (Meeting Minutes, Schedule, diagrams, presentations) - [Right-Click to open in a New Tab] - https://drive.google.com/drive/folders/0B3TcDil49wm8LTJxQk90RjZUMm8 
+**Team documentation** (Meeting Minutes, Schedule, diagrams, presentations) - <a href="https://drive.google.com/drive/folders/0B3TcDil49wm8LTJxQk90RjZUMm8" target="_blank">drive.google.com/drive/folders/0B3TcDil49wm8LTJxQk90RjZUMm8</a>
 ___
 ___ 
 
@@ -269,7 +269,7 @@ I have completed my Final Journal and the Professional Behavior Report.  Both ha
 
 *Final Journal Report - https://plus.google.com/u/0/communities/113352767320670346428/stream/b894aa8b-e470-4640-b7bd-607e8f36aab9
 
-*Professional Behavior Report - [https://plus.google.com/u/0/communities/113352767320670346428/stream/01061865-4c35-4eed-b3e6-88594b0e26c4](https://plus.google.com/u/0/communities/113352767320670346428/stream/01061865-4c35-4eed-b3e6-88594b0e26c4)
+*Professional Behavior Report - <a href="https://plus.google.com/u/0/communities/113352767320670346428/stream/01061865-4c35-4eed-b3e6-88594b0e26c4" target="_blank">plus.google.com/u/0/communities/113352767320670346428/stream/01061865-4c35-4eed-b3e6-88594b0e26c4</a>
 
 
 
