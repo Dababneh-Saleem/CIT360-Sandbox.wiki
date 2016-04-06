@@ -254,12 +254,14 @@ In thinking about the means in which you have to review my work I realized that 
 
 
 **UML Diagrams:**
+
 *Use Case Document for Game-On app design: https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_UseCase.png
 
 *State Diagram for Game-On app design: https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_StateUML.png
 
 
 **Final Reports**
+
 I have completed my Final Journal and the Professional Behavior Report.  Both have been compiled using a newly formed Google+ Community, each sub-page link is found below:
 
 *Final Journal Report - https://plus.google.com/u/0/communities/113352767320670346428/stream/b894aa8b-e470-4640-b7bd-607e8f36aab9
