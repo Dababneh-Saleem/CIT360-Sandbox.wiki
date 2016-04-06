@@ -253,9 +253,12 @@ ___
 In thinking about the means in which you have to review my work I realized that I was making it quite difficult for you to navigate through my sample.  I spent some time today refactoring my sample into one application package.  You can find the updated sample here: https://github.com/Dababneh-Saleem/CIT360-Sandbox/tree/Portfolio/NetBeansProjects/MVCIntegrationSample/src/integrationsample
 
 
-Use Case Document for Game-On app design: https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_UseCase.png
+**UML Diagrams:**
+*Use Case Document for Game-On app design: https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_UseCase.png
 
-State Diagram for Game-On app design: https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_StateUML.png
+*State Diagram for Game-On app design: https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_StateUML.png
+
+
 
 I have completed my Final Journal and the Professional Behavior Report.  Both have been compiled using a newly formed Google+ Community, each sub-page link is found below:
 
