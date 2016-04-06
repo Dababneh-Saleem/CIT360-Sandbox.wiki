@@ -257,9 +257,9 @@ In thinking about the means in which you have to review my work I realized that 
   
 **UML Diagrams:**
 
-*Use Case Document for Game-On app design: https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_UseCase.png
+*Use Case Document for Game-On app design: <a href="https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_UseCase.png" target="_blank">github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_UseCase.png</a>
 
-*State Diagram for Game-On app design: https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_StateUML.png
+*State Diagram for Game-On app design: <a href="https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_StateUML.png" target="_blank">github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_StateUML.png</a>
   
 _  
   
