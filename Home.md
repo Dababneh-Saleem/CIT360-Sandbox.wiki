@@ -265,7 +265,8 @@ In thinking about the means in which you have to review my work I realized that 
 
 *Class Diagram for Game-On app design: <a href="https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_ClassUML.png" target="_blank">github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_ClassUML.png</a>
 
-*Sequence Diagram for Game-On app design: <a href="https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_SequenceDiagram.png" target="_blank">github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_SequenceDiagram.png</a>
+*Sequence Diagram for Game-On app design: <a href="https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_SequenceDiagram.png" target="_blank">github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_SequenceDiagram.png</a>  
+
 _  
   
 **Final Reports**
