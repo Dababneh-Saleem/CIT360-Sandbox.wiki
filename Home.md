@@ -257,13 +257,15 @@ In thinking about the means in which you have to review my work I realized that 
   
 **UML Diagrams:**
 
-*Use Case Document for Game-On app design: <a href="https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_UseCase.png" target="_blank">github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_UseCase.png</a>
+*Use Case Diagram for Game-On app design: <a href="https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_UseCase.png" target="_blank">github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_UseCase.png</a>
 
 *State Diagram for Game-On app design: <a href="https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_StateUML.png" target="_blank">github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_StateUML.png</a>
   
-*Use Case Document (UPDATED 04/07/2016) - <a href="https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_UseCase_Update.png" target="_blank">github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_UseCase_Update.png</a>
+*Use Case Diagram (UPDATED 04/07/2016) - <a href="https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_UseCase_Update.png" target="_blank">github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_UseCase_Update.png</a>
 
+*Class Diagram for Game-On app design: <a href="https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_ClassUML.png" target="_blank">github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_ClassUML.png</a>
 
+*Sequence Diagram for Game-On app design: <a href="https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_SequenceDiagram.png" target="_blank">github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_SequenceDiagram.png</a>
 _  
   
 **Final Reports**
