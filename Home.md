@@ -267,6 +267,8 @@ In thinking about the means in which you have to review my work I realized that 
 
 *Sequence Diagram for Game-On app design: <a href="https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_SequenceDiagram.png" target="_blank">github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn_SequenceDiagram.png</a>  
 
+*Use Case Document (UPDATED 04/07/2016) - <a href="https://github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn%20-%20Use%20Case%20Document_v2.pdf" target="_blank">github.com/Dababneh-Saleem/CIT360-Sandbox/blob/master/GameOn%20-%20Use%20Case%20Document_v2.pdf</a>   
+
 _  
   
 **Final Reports**
